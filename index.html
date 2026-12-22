@@ -17,11 +17,13 @@
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
     <nav class="nav wrap" aria-label="주요 메뉴">
-      <a class="brand" href="#top">김민석<span>.</span></a>
-      <div class="nav-links">
-        <a href="#education">Education</a><a href="#certification">Certification</a><a href="#research">Vulnerability Research</a><a href="#projects">Projects</a><a href="#blog">Blog</a>
+      <div class="nav-header">
+        <a class="brand" href="#top">김민석<span>.</span></a>
+        <button class="theme-toggle" type="button" aria-label="밝은 테마로 변경" title="테마 변경">☼</button>
       </div>
-      <button class="theme-toggle" type="button" aria-label="밝은 테마로 변경" title="테마 변경">☼</button>
+      <div class="nav-links">
+        <a href="#tech-stack">Tech Stack</a><a href="#education">Education</a><a href="#certification">Certification</a><a href="#research">Vulnerability Research</a><a href="#projects">Projects</a><a href="#blog">Blog</a>
+      </div>
     </nav>
   </header>
 
@@ -30,19 +32,40 @@
       <div class="avatar" role="img" aria-label="LazyBear 프로필 사진"></div>
       <h1 id="intro-title">김민석</h1>
       <p class="role">Security &amp; Development</p>
-      <p class="hero-details"><span class="birth-date"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M11 3c0-1 1-2 1-2s1 1 1 2a1 1 0 0 1-2 0ZM4 13h16v8H4zM3 21h18M12 6v3M7 9h10a3 3 0 0 1 3 3v1H4v-1a3 3 0 0 1 3-3ZM4 16c1 0 1-1 2-1s1 1 2 1 1-1 2-1 1 1 2 1 1-1 2-1 1 1 2 1 1-1 2-1 1 1 2 1"></path></svg><span class="sr-only">생년월일 </span>2000.06.10</span></p>
-      <p class="skill-label" id="skill-label">Tech Stack</p>
-      <div class="skill-list" aria-labelledby="skill-label">
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-4 0-4 2-4 4v2h7M8 7H6a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h2v-2a3 3 0 0 1 3-3h4a3 3 0 0 0 3-3V6c0-2-2-3-6-3ZM12 21c4 0 4-2 4-4v-2H9m7 2h2a3 3 0 0 0 3-3v-2a3 3 0 0 0-3-3h-1M10 6h.01M14 18h.01"/></svg>Python</span>
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10v3a5 5 0 0 1-10 0v-3Zm10 1h1a2 2 0 0 1 0 4h-2M5 20h14M10 9c-2-2 3-2 1-4M14 9c-2-2 3-2 1-5"/></svg>Java</span>
-        <span><svg aria-hidden="true" viewBox="0 0 32 24"><path d="M2 9h5M1 12h5M3 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><text x="8" y="17" fill="currentColor" font-family="sans-serif" font-size="12" font-weight="700" font-style="italic">GO</text></svg>Go</span>
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Web Security</span>
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></svg>Android Security</span>
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.59c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</span>
-      </div>
+      <p class="intro">안드로이드 모바일 앱의 취약점을 찾고 분석합니다.</p>
+      <p class="hero-details"><span class="birth-date"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M11 3c0-1 1-2 1-2s1 1 1 2a1 1 0 0 1-2 0ZM4 13h16v8H4zM3 21h18M12 6v3M7 9h10a3 3 0 0 1 3 3v1H4v-1a3 3 0 0 1 3-3ZM4 16c1 0 1-1 2-1s1 1 2 1 1-1 2-1 1 1 2 1 1-1 2-1 1 1 2 1 1-1 2-1 1 1 2 1"></path></svg><span class="sr-only">생년월일 </span>2000.06.10</span><span class="email-address"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="sr-only">이메일 </span>hs1261101@gmail.com</span></p>
       <div class="socials">
         <a class="button" href="https://github.com/LazyBear8372" target="_blank" rel="noopener noreferrer">↗ &nbsp; GitHub</a>
         <a class="button" href="https://velog.io/@ymail837/posts" target="_blank" rel="noopener noreferrer">↗ &nbsp; Blog</a>
+      </div>
+    </section>
+
+    <section class="section" id="tech-stack" aria-labelledby="tech-stack-title">
+      <h2 id="tech-stack-title">Tech Stack</h2>
+      <div class="skill-groups">
+      <div class="skill-group">
+      <h3 class="skill-category" id="languages-label">Languages</h3>
+      <div class="skill-list" aria-labelledby="languages-label">
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-4 0-4 2-4 4v2h7M8 7H6a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h2v-2a3 3 0 0 1 3-3h4a3 3 0 0 0 3-3V6c0-2-2-3-6-3ZM12 21c4 0 4-2 4-4v-2H9m7 2h2a3 3 0 0 0 3-3v-2a3 3 0 0 0-3-3h-1M10 6h.01M14 18h.01"/></svg>Python</span>
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h10v3a5 5 0 0 1-10 0v-3Zm10 1h1a2 2 0 0 1 0 4h-2M5 20h14M10 9c-2-2 3-2 1-4M14 9c-2-2 3-2 1-5"/></svg>Java</span>
+        <span><svg aria-hidden="true" viewBox="0 0 32 24"><path d="M2 9h5M1 12h5M3 15h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><text x="8" y="17" fill="currentColor" font-family="sans-serif" font-size="12" font-weight="700" font-style="italic">GO</text></svg>Go</span>
+      </div>
+      </div>
+      <div class="skill-group">
+      <h3 class="skill-category" id="security-label">Security</h3>
+      <div class="skill-list" aria-labelledby="security-label">
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Web Security</span>
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></svg>Android Security</span>
+      </div>
+      </div>
+      <div class="skill-group">
+      <h3 class="skill-category" id="tools-label">Tools</h3>
+      <div class="skill-list" aria-labelledby="tools-label">
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M5 16V8m0 8c0 1-1 1.5-2 1M7 16l2.5-8 2.5 8m-4-2h3m2-6h2.5a4 4 0 0 1 0 8H13zM18 8l3 8m0-8-3 8"/></svg>JADX</span>
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M13 3 7 11h5v3h5l-6 7"/></svg>Burp Suite</span>
+        <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.59c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</span>
+      </div>
+      </div>
       </div>
     </section>
 
