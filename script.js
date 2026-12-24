@@ -11,4 +11,9 @@
   }
   setTheme(savedTheme === 'light' ? 'light' : 'dark');
   button.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+  document.querySelector('.print-button').addEventListener('click', () => {
+    const originalTitle = document.title;
+    document.title = '김민석_이력서';
+    try { window.print(); } finally { document.title = originalTitle; }
+  });
 })();

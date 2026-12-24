@@ -9,6 +9,7 @@
 .education-entry + .education-entry { border-top: 1px solid var(--line); }
 .avatar { background: var(--panel) url('profile.jpg') 50% 32% / 300% no-repeat; }
 body { font-size: 17px; }
+.section { padding: 20px 0; }
 .nav-links a { font-size: 15px; }
 .intro, .entry p, .project p, .research-item p, .section-intro, .highlights { font-size: 16px; }
 .muted, .research-item .muted, .project .muted { font-size: 15px; }
@@ -70,8 +71,8 @@ h3 { font-size: 19px; }
 
 .hero-details { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 20px; color: var(--muted); font-size: 16px; }
 
-.birth-date, .email-address { display: inline-flex; align-items: center; gap: 6px; }
-.birth-date svg, .email-address svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
+.birth-date, .phone-number, .email-address { display: inline-flex; align-items: center; gap: 6px; }
+.birth-date svg, .phone-number svg, .email-address svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 .hero-details { flex-direction: column; align-items: flex-start; margin-bottom: 12px; }
@@ -90,8 +91,8 @@ h3 { font-size: 19px; }
 .section { border-top: 0; padding: 32px 0; }
 @media (max-width: 900px) { .section { padding: 26px 0; } }
 
-#education .timeline, #certification .timeline { display: grid; gap: 10px; }
-#education .education-entry, #certification .education-entry {
+#education .timeline, #certification .timeline, #language .timeline { display: grid; gap: 10px; }
+#education .education-entry, #certification .education-entry, #language .education-entry {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 9px;
@@ -102,19 +103,19 @@ h3 { font-size: 19px; }
 .section h2::before { content: ""; width: 4px; height: 1em; flex: none; border-radius: 2px; background: var(--accent); }
 .section h2::after { margin-left: -12px; }
 
-#certification .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 700px) { #certification .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 420px) { #certification .timeline { grid-template-columns: 1fr; } }
+#certification .timeline, #language .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 700px) { #certification .timeline, #language .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { #certification .timeline, #language .timeline { grid-template-columns: 1fr; } }
 
 /* Subtle depth and movement for interactive and content cards. */
 :root { --card-shadow: 0 8px 24px rgba(0, 0, 0, .18); --card-shadow-hover: 0 14px 32px rgba(0, 0, 0, .28); }
 :root[data-theme=light] { --card-shadow: 0 6px 20px rgba(30, 30, 40, .07); --card-shadow-hover: 0 12px 28px rgba(30, 30, 40, .13); }
-.research-item, .project, #education .education-entry, #certification .education-entry, .blog-link {
+.research-item, .project, #education .education-entry, #certification .education-entry, #language .education-entry, .blog-link {
   box-shadow: var(--card-shadow);
   transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
 }
 @media (hover: hover) {
-  .research-item:hover, .project:hover, #education .education-entry:hover, #certification .education-entry:hover, .blog-link:hover {
+  .research-item:hover, .project:hover, #education .education-entry:hover, #certification .education-entry:hover, #language .education-entry:hover, .blog-link:hover {
     transform: translateY(-3px);
     box-shadow: var(--card-shadow-hover);
     border-color: var(--accent);
@@ -128,8 +129,8 @@ h3 { font-size: 19px; }
   .hero h1 { font-size: clamp(26px, 7vw, 36px); overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .research-item, .project, #education .education-entry, #certification .education-entry, .blog-link { transition: none; }
-  .research-item:hover, .project:hover, #education .education-entry:hover, #certification .education-entry:hover, .blog-link:hover { transform: none; }
+  .research-item, .project, #education .education-entry, #certification .education-entry, #language .education-entry, .blog-link { transition: none; }
+  .research-item:hover, .project:hover, #education .education-entry:hover, #certification .education-entry:hover, #language .education-entry:hover, .blog-link:hover { transform: none; }
 }
 
 /* Slightly larger typography and controls throughout the portfolio. */
@@ -144,6 +145,9 @@ h2 { font-size: 29px; }
 h3 { font-size: 20px; }
 .entry-label, .project-type, .footer { font-size: 16px; }
 .button, .project-link { font-size: 17px; }
+.print-button { color: var(--text); cursor: pointer; }
+@media (min-width: 901px) { .print-button { margin-top: 20px; } }
+@media (max-width: 900px) { .print-button { order: 4; } }
 .section .skill-category { font-size: 15px; }
 .skill-list span { font-size: 15px; padding: 8px 13px; }
 .skill-list svg { width: 18px; height: 18px; }
@@ -178,4 +182,67 @@ h3 { font-size: 20px; }
 @media (prefers-reduced-motion: reduce) {
   .skill-list span, .skill-list svg { transition: none; }
   .skill-list span:hover { transform: none; }
+}
+
+/* Keep the portfolio comfortable to scan on screen and on paper. */
+body { font-size: 17px; }
+.hero h1 { font-size: 40px; }
+.role { font-size: 18px; }
+.intro, .entry p, .project p, .research-item p, .section-intro, .highlights { font-size: 16px; }
+.hero-details, .muted, .research-item .muted, .project .muted, .project-achievements { font-size: 15px; }
+h2 { font-size: 26px; }
+h3, .section .skill-category { font-size: 18px; }
+.button, .project-link, .skill-list span { font-size: 15px; }
+.research-item, .project, #education .education-entry, #certification .education-entry, #language .education-entry { padding: 15px 17px; }
+.skill-list span { padding: 6px 9px; }
+@media (max-width: 900px) { h2 { font-size: 24px; } }
+@media (max-width: 600px) { .hero h1 { font-size: clamp(26px, 7vw, 36px); } }
+
+.project { display: block; }
+.project-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 6px 16px; }
+.project-header .project-links { flex-direction: row; align-items: flex-start; flex-shrink: 1; }
+.project .project-role { margin-top: 14px; }
+.project-contributions { margin: 8px 0 14px; padding-left: 18px; color: var(--muted); font-size: 16px; list-style-type: "- "; }
+.project-contributions li + li { margin-top: 6px; }
+.project-contributions li::marker { color: var(--accent); }
+
+@media print {
+  @page { size: A4; margin: 17mm 18mm; }
+  :root, :root[data-theme=light] {
+    color-scheme: light;
+    --bg: #fff; --panel: #fff; --text: #202024; --muted: #555; --line: #ccc; --accent: #854900;
+  }
+  body { background: #fff; font-size: 12.5px; line-height: 1.5; }
+  .site-header, .skip-link, .footer, .print-button, .project-link[href$="-paper.pdf"] { display: none; }
+  main.wrap { width: 100%; margin: 0; }
+  .hero { padding: 0 0 24px; grid-template-columns: 110px minmax(0, 1fr); column-gap: 24px; }
+  .hero .avatar { width: 110px; height: 110px; grid-row: 1 / span 5; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .hero > :not(.avatar) { grid-column: 2; }
+  .hero h1 { font-size: 27px; }
+  .role { font-size: 14px; }
+  .hero .intro, .hero-details { margin-bottom: 8px; }
+  .birth-date svg, .phone-number svg, .email-address svg { width: 14px; height: 14px; }
+  .section { padding: 16px 0; }
+  h2 { margin-bottom: 14px; font-size: 19px; }
+  h3, .section .skill-category { font-size: 14px; }
+  .intro, .entry p, .project p, .research-item p, .section-intro, .highlights, .hero-details, .muted, .research-item .muted, .project .muted, .project-achievements, .project-contributions { font-size: 12.5px; }
+  .entry-label, .project-type { font-size: 11px; }
+  .button, .project-link, .skill-list span { font-size: 12px; }
+  .skill-groups, #certification .timeline, #language .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .skill-groups { gap: 16px; }
+  .section .skill-category { margin-bottom: 8px; }
+  .skill-list { gap: 5px; }
+  .skill-list span { padding: 4px 7px; }
+  .skill-list svg, .team-size svg, .project-achievements svg { width: 14px; height: 14px; }
+  .research-item, .project, #education .education-entry, #certification .education-entry, #language .education-entry, .blog-link { padding: 11px 13px; }
+  .project .project-role { margin-top: 9px; }
+  .project-contributions { margin: 6px 0 10px; padding-left: 16px; }
+  .project-contributions li + li { margin-top: 4px; }
+  .research-list, .project-list { display: block; }
+  .research-item + .research-item, .project + .project { margin-top: 10px; }
+  .project { flex-wrap: nowrap; }
+  .project-links { flex-direction: row; align-items: flex-start; }
+  .research-item, .project, .education-entry, .skill-group, .blog-link { break-inside: avoid; box-shadow: none !important; }
+  .section h2 { break-after: avoid; }
+  .skill-list span, .button, .avatar { box-shadow: none; }
 }
